@@ -6,9 +6,9 @@
     "timeStep": 3600000,
     "temperature": [
       52,
-      39,
-      38,
-      38,
+      41,
+      44,
+      45,
       36,
       37,
       34,
@@ -251,9 +251,9 @@
     "windDirection": null,
     "windGust": null,
     "precipitationTotal": [
+      1,
       0,
-      0,
-      0,
+      1,
       0,
       0,
       0,
@@ -332,9 +332,6 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
       20,
       40,
       30,
@@ -401,9 +398,6 @@
       0
     ],
     "dewPoint2m": [
-      36,
-      36,
-      34,
       33,
       32,
       30,
@@ -475,9 +469,6 @@
       47
     ],
     "surfacePressure": [
-      10034,
-      10038,
-      10041,
       10045,
       10049,
       10053,
@@ -549,9 +540,6 @@
       10207
     ],
     "humidity": [
-      979,
-      986,
-      972,
       979,
       965,
       972,
@@ -699,9 +687,9 @@
     "cloudCoverTotal": [],
     "temperatureStd": [
       0,
-      12,
-      12,
-      12,
+      0,
+      0,
+      0,
       12,
       12,
       12,
@@ -941,9 +929,9 @@
       21
     ],
     "icon": [
+      8,
       4,
-      4,
-      4,
+      7,
       4,
       4,
       4,
@@ -1015,9 +1003,6 @@
       7
     ],
     "icon1h": [
-      4,
-      4,
-      4,
       4,
       4,
       4,
@@ -1574,7 +1559,7 @@
       "dayDate": "2026-12-21",
       "temperatureMin": 33,
       "temperatureMax": 63,
-      "precipitation": 3,
+      "precipitation": 5,
       "windSpeed": 74,
       "windGust": 204,
       "windDirection": 2260,
@@ -1803,5 +1788,5 @@
   "warnings": [],
   "forecastStart": null,
   "threeHourSummaries": null,
-  "fetchedAt": "2026-12-20T23:35:30.985153+00:00"
+  "fetchedAt": "2026-12-21T02:42:05.040108+00:00"
 }
