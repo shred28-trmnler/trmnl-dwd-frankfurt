@@ -3,8 +3,10 @@ name: Update DWD Weather JSON
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
-      timezone: "Europe/Berlin"
+    - cron: '7,22,37,52 6-22 * * *'
+      timezone: 'Europe/Berlin'
+    - cron: '0 23 * * *'
+      timezone: 'Europe/Berlin'
 
 permissions:
   contents: write
