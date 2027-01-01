@@ -1702,26 +1702,6 @@
   ],
   "warnings": [
     {
-      "warnId": "2.49.0.0.276.0.DWD.PVW.1798825920000.bc1421b7-af3e-4c04-bd8d-9b7425e15f46.MUL",
-      "type": 1,
-      "level": 2,
-      "start": 1798825920000,
-      "end": 1798833600000,
-      "urls": [],
-      "info": {
-        "contact": "Deutscher Wetterdienst",
-        "web": "https://dwd.de/warnungen",
-        "sendername": "Deutscher Wetterdienst"
-      },
-      "bn": false,
-      "descriptionText": "Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) anfangs aus südlicher, später aus westlicher Richtung auf. In Schauernähe sowie in exponierten Lagen muss mit Sturmböen bis 75 km/h (21 m/s, 41 kn, Bft 9) gerechnet werden.",
-      "headline": "Amtliche WARNUNG vor WINDBÖEN",
-      "instruction": "Hinweis auf: umherfliegende leichte Gegenstände. \nHandlungsempfehlungen: \nlose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen",
-      "instructionHtml": "<b>Hinweis auf:</b><ul><li>umherfliegende leichte Gegenstände</li></ul><br/><b>Handlungsempfehlungen:</b><ul><li>lose Gegenstände sichern</li><li>z.B. Zelte und Abdeckungen befestigen</li></ul>",
-      "event": "WINDBÖEN",
-      "description": "Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) anfangs aus südlicher, später aus westlicher Richtung auf. In Schauernähe sowie in exponierten Lagen muss mit Sturmböen bis 75 km/h (21 m/s, 41 kn, Bft 9) gerechnet werden."
-    },
-    {
       "warnId": "2.49.0.0.276.0.DWD.PVW.1798797300000.1588a77c-49f1-4330-a458-d83678f9625b.MUL",
       "type": 1,
       "level": 2,
@@ -1744,5 +1724,5 @@
   ],
   "forecastStart": null,
   "threeHourSummaries": null,
-  "fetchedAt": "2027-01-01T19:52:22.089336+00:00"
+  "fetchedAt": "2027-01-01T20:07:20.822020+00:00"
 }
