@@ -22,7 +22,7 @@
       48,
       49,
       46,
-      38,
+      41,
       33,
       31,
       27,
@@ -267,7 +267,7 @@
       0,
       0,
       0,
-      1,
+      0,
       1,
       1,
       1,
@@ -325,7 +325,6 @@
       0
     ],
     "sunshine": [
-      150,
       90,
       40,
       0,
@@ -385,7 +384,6 @@
       0
     ],
     "dewPoint2m": [
-      -2,
       0,
       0,
       1,
@@ -443,7 +441,6 @@
       -18
     ],
     "surfacePressure": [
-      9994,
       10001,
       10008,
       10014,
@@ -501,7 +498,6 @@
       10276
     ],
     "humidity": [
-      751,
       790,
       801,
       830,
@@ -575,7 +571,7 @@
       true,
       true,
       true,
-      true,
+      false,
       false,
       false,
       false,
@@ -651,7 +647,7 @@
       0,
       0,
       0,
-      9,
+      0,
       10,
       10,
       9,
@@ -893,7 +889,7 @@
       3,
       4,
       4,
-      18,
+      8,
       18,
       18,
       18,
@@ -951,7 +947,6 @@
       4
     ],
     "icon1h": [
-      18,
       18,
       18,
       18,
@@ -1494,11 +1489,11 @@
       "dayDate": "2027-01-02",
       "temperatureMin": 23,
       "temperatureMax": 49,
-      "precipitation": 9,
+      "precipitation": 8,
       "windSpeed": 204,
       "windGust": 389,
       "windDirection": 2380,
-      "sunshine": 1540,
+      "sunshine": 1500,
       "sunrise": 1798874662000,
       "sunset": 1798904116000,
       "moonrise": 1798857333000,
@@ -1723,5 +1718,5 @@
   "warnings": [],
   "forecastStart": null,
   "threeHourSummaries": null,
-  "fetchedAt": "2027-01-02T16:07:42.069680+00:00"
+  "fetchedAt": "2027-01-02T16:22:23.108190+00:00"
 }
